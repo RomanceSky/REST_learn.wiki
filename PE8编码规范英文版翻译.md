@@ -1,11 +1,7 @@
 英文地址[原文](https://legacy.python.org/dev/peps/pep-0008/)
-
+具体看[Google](http://zh-google-styleguide.readthedocs.io/en/latest/google-python-styleguide/python_language_rules/#id7)
 
 ```
-
-
-
-
 一致性————————知道何时不一致
     项目一致性
     模块一致性
